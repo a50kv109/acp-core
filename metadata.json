@@ -1,0 +1,6 @@
+{
+  "name": "ACP-Core",
+  "description": "Deterministic Engineering Reflex Runtime",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
