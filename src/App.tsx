@@ -1,6 +1,9 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
+import LanguageSwitcher from './components/LanguageSwitcher';
 
 export default function App() {
+  const { t } = useTranslation();
   return (
     <div className="w-full h-full bg-[#0d1117] text-[#c9d1d9] flex flex-col font-sans overflow-hidden">
       <nav className="h-16 border-b border-[#30363d] bg-[#161b22] flex items-center justify-between px-8 shrink-0">
@@ -12,10 +15,11 @@ export default function App() {
             <span className="text-[#58a6ff] hover:underline cursor-pointer">a50kv109</span>
             <span className="text-[#8b949e]">/</span>
             <span className="text-white">acp-core</span>
-            <span className="ml-2 text-xs border border-[#30363d] rounded-full px-2 py-0.5 text-[#8b949e] font-normal">Public</span>
+            <span className="ml-2 text-xs border border-[#30363d] rounded-full px-2 py-0.5 text-[#8b949e] font-normal">{t('public')}</span>
           </div>
         </div>
         <div className="flex items-center gap-4 text-sm font-medium">
+          <LanguageSwitcher />
           <div className="flex border border-[#30363d] rounded-md overflow-hidden bg-[#21262d]">
             <button className="px-3 py-1 border-r border-[#30363d] hover:bg-[#30363d] cursor-pointer">Star</button>
             <span className="px-3 py-1">1.2k</span>
@@ -30,8 +34,8 @@ export default function App() {
         <div className="flex-grow flex flex-col gap-6 overflow-hidden">
           <div className="bg-[#0d1117] border border-[#30363d] rounded-xl p-8 flex flex-col h-full overflow-hidden shadow-2xl ring-1 ring-white/5">
             <div className="mb-8 border-b border-[#30363d] pb-6 shrink-0">
-              <h1 className="text-4xl font-extrabold text-white mb-3 tracking-tight">Deterministic Engineering Reflex Runtime</h1>
-              <p className="text-xl text-[#8b949e] leading-relaxed">High-integrity local safety diagnostics toolkit for autonomous systems, robotics, and industrial automation.</p>
+              <h1 className="text-4xl font-extrabold text-white mb-3 tracking-tight">{t('title')}</h1>
+              <p className="text-xl text-[#8b949e] leading-relaxed">{t('description')}</p>
               <div className="flex gap-3 mt-6">
                 <span className="bg-[#238636]/10 text-[#2ea043] border border-[#238636]/30 px-3 py-1 rounded-full text-xs font-mono uppercase tracking-wider">Safety Grade</span>
                 <span className="bg-[#1f6feb]/10 text-[#58a6ff] border border-[#1f6feb]/30 px-3 py-1 rounded-full text-xs font-mono uppercase tracking-wider">Zero-Learning</span>
